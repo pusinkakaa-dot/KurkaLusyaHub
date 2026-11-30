@@ -2,7 +2,7 @@ local UserInputService = game:GetService("UserInputService")
 local player = game.Players.LocalPlayer
 local playerGui = player:WaitForChild("PlayerGui")
 
--- Удаляем старый GUI и старый обработчик (если скрипт запускался повторно)
+-- Удаляем старый GUI и старые обработчики (если скрипт запускался повторно)
 local oldGui = playerGui:FindFirstChild("KurkaLusyaHubScreenGui")
 if oldGui then
 	oldGui:Destroy()
@@ -13,12 +13,16 @@ if _G.KurkaLusyaHubInputConn then
 	_G.KurkaLusyaHubInputConn = nil
 end
 
+if _G.KurkaLusyaHubEnabledConn then
+	_G.KurkaLusyaHubEnabledConn:Disconnect()
+	_G.KurkaLusyaHubEnabledConn = nil
+end
+
 -- ScreenGui
 local screenGui = Instance.new("ScreenGui")
 screenGui.Name = "KurkaLusyaHubScreenGui"
 screenGui.ResetOnSpawn = false
-screenGui.DisplayOrder = 2147483647
-screenGui.IgnoreGuiInset = true
+screenGui.DisplayOrder = 1000000
 screenGui.Parent = playerGui
 
 -- Frame
@@ -769,11 +773,21 @@ button34.TextWrapped = true
 button34.TextStrokeColor3 = Color3.fromRGB(0, 0, 0)
 button34.TextStrokeTransparency = 0
 
+-- Защита от принудительного выключения Enabled сторонними скриптами
+local isToggledByUser = true
+
+_G.KurkaLusyaHubEnabledConn = screenGui:GetPropertyChangedSignal("Enabled"):Connect(function()
+	if isToggledByUser and not screenGui.Enabled then
+		screenGui.Enabled = true
+	end
+end)
+
 -- ================= Off|On KurkaLusyaHub-menu =================
 _G.KurkaLusyaHubInputConn = UserInputService.InputBegan:Connect(function(input, gameProcessed)
 	if gameProcessed then return end
 	
 	if input.KeyCode == Enum.KeyCode.RightShift and screenGui.Parent then
-		screenGui.Enabled = not screenGui.Enabled
+		isToggledByUser = not screenGui.Enabled
+		screenGui.Enabled = isToggledByUser
 	end
 end)
