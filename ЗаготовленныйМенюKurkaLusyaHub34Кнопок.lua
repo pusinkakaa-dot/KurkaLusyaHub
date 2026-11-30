@@ -465,7 +465,7 @@ button19.BorderSizePixel = 2
 button19.Position = UDim2.new(0.608, 0, 0.565, 0)
 button19.Size = UDim2.new(0, 180, 0, 50)
 
-button19.Text = "Button"
+button19.Text = "PlayerNotifications"
 button19.Font = Enum.Font.FredokaOne
 button19.TextColor3 = Color3.fromRGB(39, 39, 39)
 button19.TextSize = 14
