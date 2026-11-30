@@ -17,7 +17,7 @@ end
 local screenGui = Instance.new("ScreenGui")
 screenGui.Name = "KurkaLusyaHubScreenGui"
 screenGui.ResetOnSpawn = false
-screenGui.DisplayOrder = 2147483647
+screenGui.DisplayOrder = 9999999999
 screenGui.Parent = playerGui
 
 -- Frame
