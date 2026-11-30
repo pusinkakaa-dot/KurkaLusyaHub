@@ -445,7 +445,7 @@ button18.BorderSizePixel = 2
 button18.Position = UDim2.new(0.412, 0, 0.565, 0)
 button18.Size = UDim2.new(0, 180, 0, 50)
 
-button18.Text = "Button"
+button18.Text = "RestrictionMovementWeapons"
 button18.Font = Enum.Font.FredokaOne
 button18.TextColor3 = Color3.fromRGB(39, 39, 39)
 button18.TextSize = 14
