@@ -1,8 +1,3 @@
-local ReplicatedStorage = game:GetService("ReplicatedStorage")
-local pusyaFolder = ReplicatedStorage:FindFirstChild("PusyaCode")
-
-if pusyaFolder and pusyaFolder:IsA("Folder") then
-
 local UserInputService = game:GetService("UserInputService")
 local player = game.Players.LocalPlayer
 local playerGui = player:WaitForChild("PlayerGui")
@@ -23,7 +18,6 @@ local screenGui = Instance.new("ScreenGui")
 screenGui.Name = "KurkaLusyaHubScreenGui"
 screenGui.ResetOnSpawn = false
 screenGui.Parent = playerGui
-screenGui.DisplayOrder = 999999999
 
 -- Frame
 local frame = Instance.new("Frame")
@@ -781,5 +775,3 @@ _G.KurkaLusyaHubInputConn = UserInputService.InputBegan:Connect(function(input, 
 		screenGui.Enabled = not screenGui.Enabled
 	end
 end)
-
-end
