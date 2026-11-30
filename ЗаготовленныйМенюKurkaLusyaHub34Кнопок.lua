@@ -448,7 +448,7 @@ button18.Size = UDim2.new(0, 180, 0, 50)
 button18.Text = "RestrictionMovementWeapons"
 button18.Font = Enum.Font.FredokaOne
 button18.TextColor3 = Color3.fromRGB(39, 39, 39)
-button18.TextSize = 14
+button18.TextSize = 13
 button18.TextStrokeColor3 = Color3.fromRGB(0, 0, 0)
 button18.TextStrokeTransparency = 0
 
