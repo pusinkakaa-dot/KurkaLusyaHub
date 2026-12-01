@@ -485,7 +485,7 @@ button20.BorderSizePixel = 2
 button20.Position = UDim2.new(0.804, 0, 0.565, 0)
 button20.Size = UDim2.new(0, 180, 0, 50)
 
-button20.Text = "Button"
+button20.Text = "Corpse ESP (Text)"
 button20.Font = Enum.Font.FredokaOne
 button20.TextColor3 = Color3.fromRGB(39, 39, 39)
 button20.TextSize = 14
