@@ -505,7 +505,7 @@ button21.BorderSizePixel = 2
 button21.Position = UDim2.new(0.02, 0, 0.677, 0)
 button21.Size = UDim2.new(0, 180, 0, 50)
 
-button21.Text = "MuzzleEffectGun"
+button21.Text = "Button"
 button21.Font = Enum.Font.FredokaOne
 button21.TextColor3 = Color3.fromRGB(39, 39, 39)
 button21.TextSize = 14
