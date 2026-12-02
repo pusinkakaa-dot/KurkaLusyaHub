@@ -525,7 +525,7 @@ button22.BorderSizePixel = 2
 button22.Position = UDim2.new(0.216, 0, 0.677, 0)
 button22.Size = UDim2.new(0, 180, 0, 50)
 
-button22.Text = "Button"
+button22.Text = "SightAlert"
 button22.Font = Enum.Font.FredokaOne
 button22.TextColor3 = Color3.fromRGB(39, 39, 39)
 button22.TextSize = 14
